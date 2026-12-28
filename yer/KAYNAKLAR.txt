@@ -1,0 +1,3 @@
+Videodaki yer adları (scripts/yer_uret.mjs ile üretilir)
+- Türkiye ve KKTC il, ilçe, semt, mahalle ve köy adları: © OpenStreetMap katkıcıları, ODbL 1.0, https://www.openstreetmap.org/copyright
+- Protomaps dünya dosyasından çıkarıldı (20261227), https://protomaps.com
